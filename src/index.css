@@ -1,0 +1,12 @@
+/* Tailwind v4 exports a prebuilt `index.css` file; import that directly */
+@import "tailwindcss/index.css";
+
+/* Add any application global styles below */
+/* Example: body background and default font smoothing */
+html, body, #root {
+	height: 100%;
+}
+body {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
